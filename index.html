@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Flórez Design House · Diseño interior residencial y comercial, mobiliario a la medida y diseño sin obra. Proyectos y recorridos 360°.">
+<title>Flórez Design House · Diseño de interiores</title>
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" type="image/png" sizes="128x128" href="assets/marca/favicon.png">
+<link rel="shortcut icon" href="favicon.ico">
+<meta name="theme-color" content="#141710">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Flórez Design House">
+<meta property="og:title" content="Flórez Design House · Diseño de interiores">
+<meta property="og:description" content="Diseño interior residencial y comercial, mobiliario a la medida y diseño sin obra. Proyectos y recorridos 360°.">
+<meta property="og:url" content="https://droi-de.github.io/florez-design-house/">
+<meta property="og:image" content="https://droi-de.github.io/florez-design-house/assets/marca/portada-social.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Dormitorio principal de Flórez Design House">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body class="home">
+<header class="nav glass">
+  <a class="brand" href="index.html" aria-label="Flórez Design House - Inicio">
+    <img src="assets/marca/logo.webp" alt="Logo Flórez Design House" width="232" height="240">
+    <span id="brand"></span>
+  </a>
+  <div class="nav-right">
+    <nav id="primaryNav" aria-label="Navegación principal">
+      <a href="#inicio">Inicio</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#servicios">Servicios</a>
+      <a href="#estudio">Estudio</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="nav-cta" href="#contacto" aria-label="Agenda tu proyecto">
+      <span class="cta-full" aria-hidden="true">Agenda tu proyecto</span>
+      <span class="cta-short" aria-hidden="true">Hablemos</span>
+    </a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="primaryNav" aria-label="Abrir menú">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+<section id="inicio" class="home-hero">
+  <img id="homeHeroImg" class="home-hero-bg" src="assets/dormitorio/cuarto-dia.webp" alt="Dormitorio principal de día" fetchpriority="high">
+  <div class="home-hero-inner">
+    <p class="eyebrow" id="homeEyebrow"></p>
+    <h1 id="homeHeadline"></h1>
+    <p class="home-lead" id="homeLead"></p>
+    <div class="hero-actions">
+      <a class="btn" href="#proyectos">Ver proyectos</a>
+      <a class="btn btn-outline" href="#contacto">Hablemos</a>
+    </div>
+  </div>
+  <a class="featured-pill glass" id="featuredLink" href="proyecto-dormitorio.html">
+    <span>Proyecto destacado</span>
+    <strong id="featuredName">Dormitorio principal</strong>
+    <span class="featured-arrow" aria-hidden="true">→</span>
+  </a>
+</section>
+
+<section id="proyectos" class="wrap projects">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">Portafolio</p>
+      <h2 id="projectsTitle"></h2>
+    </div>
+    <p class="lead" id="projectsLead"></p>
+  </div>
+  <div class="project-grid" id="projectGrid"></div>
+</section>
+
+<section id="servicios" class="wrap services-section">
+  <div class="section-head">
+    <div>
+      <p class="eyebrow">Servicios</p>
+      <h2 id="servicesTitle"></h2>
+    </div>
+    <p class="lead" id="servicesLead"></p>
+  </div>
+  <div class="service-grid" id="serviceGrid"></div>
+</section>
+
+<section id="estudio" class="wrap studio">
+  <div class="glass studio-card">
+    <figure class="studio-portrait">
+      <img src="assets/estudio/angelica-florez.webp" alt="Angélica Flórez, fundadora de Flórez Design House" width="743" height="871" loading="lazy" decoding="async">
+    </figure>
+    <div class="studio-copy">
+      <p class="eyebrow" id="aboutEyebrow">Sobre mí</p>
+      <h2 id="aboutTitle"></h2>
+      <div class="about-copy" id="aboutText"></div>
+      <aside class="studio-quote">
+        <p id="aboutQuote"></p>
+        <cite id="aboutQuoteAuthor"></cite>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section id="contacto" class="wrap contact">
+  <div class="glass contact-card">
+    <div class="contact-copy">
+      <p class="eyebrow">Hablemos</p>
+      <h2>¿Diseñamos tu espacio?</h2>
+      <p class="lead" id="contactText"></p>
+      <p class="contact-note" id="contactNote"></p>
+    </div>
+    <div class="contact-actions" id="contactActions" role="group" aria-label="Canales de contacto"></div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap site-foot">
+  <div class="foot-top">
+    <div class="foot-brand">
+      <strong id="footBrand"></strong>
+      <p id="footTagline"></p>
+    </div>
+    <div class="foot-links" id="footLinks" role="group" aria-label="Enlaces de contacto"></div>
+  </div>
+  <div class="foot-bottom">
+    <small id="foot"></small>
+    <small id="credit"></small>
+  </div>
+</footer>
+
+<a id="waFloat" class="wa-float" href="#" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp" hidden>
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  <span>WhatsApp</span>
+</a>
+
+<script src="js/config.js"></script>
+<script src="js/projects.js"></script>
+<script src="js/shared.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>
